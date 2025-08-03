@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 700vh;
+  background: #131313;
+}
+
+.container {
+  height: 25vh;
+  bottom: 0;
+  position: fixed;
+  width: 100%;
+}
+
+.slider {
+  position: absolute;
+  width: 400vw;
+  height: 400vw;
+  max-width: 3000px;
+  max-height: 3000px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 8%;
+  height: 8%;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    0 4px 16px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: linear-gradient(180.9deg, rgba(51, 51, 57, 0.7) -0.58%, rgba(53, 53, 56, 0.7) 66.34%, rgba(38, 38, 39, 0.7) 101.25%), rgba(62, 62, 62, 0.4);
+  transition: all 0.3s ease;
+  padding: 20px;
+}
+
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+</style>
+<body>
+
+  <div class="container">
+    <div class="slider">
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/1005.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/1021.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/1022.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/1024.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/1025.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/006.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/976.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/078.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/066.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/043.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/078.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/765.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/678.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/667.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/891.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/221.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/342.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/421.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/555.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/613.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/777.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/169.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/278.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/388.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/404.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/504.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/604.png" />
+      </div>
+      <div class="img">
+        <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/674.png" />
+      </div>
+    </div>
+  </div>
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+      <script>
+
+let slider = document.querySelector(".slider");
+let images = gsap.utils.toArray(".img");
+
+function sliderCircle() {
+  let radius = slider.offsetWidth / 2;
+  let center = slider.offsetWidth / 2;
+  let total = images.length;
+  let slice = (2 * Math.PI) / total;
+
+  images.forEach((item, i) => {
+    let radian = i * slice;
+
+    let x = radius * Math.sin(radian) + center;
+    let y = - radius * Math.cos(radian) + center;
+
+    gsap.set(item, {
+      rotation: radian + "rad",
+      xPercent: -50,
+      yPercent: -50,
+      x: x,
+      y: y
+    });
+  });
+}
+
+sliderCircle();
+
+window.addEventListener("resize", sliderCircle);
+
+gsap.to(".slider", {
+  rotate: () => -360,
+  ease: "none",
+  duration: images.length,
+  scrollTrigger: {
+    start: 0,
+    end: "max",
+    scrub: 1,
+  }
+});
+      </script>
+</body>
+</html>
